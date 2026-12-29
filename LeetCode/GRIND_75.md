@@ -10,7 +10,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 ## Checklist
 
 ### 📂 Array
-- [x] [Two Sum](./C++/Easy/1. Two Sum/)
+- [ ] Two Sum
 - [ ] Best Time to Buy and Sell Stock
 - [ ] Contains Duplicate
 - [ ] Product of Array Except Self
@@ -67,7 +67,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Reorder List
 
 ### 📂 Matrix
-- [ ] Set Matrix Zeroes
+- [x] [Set Matrix Zeroes](./C++/Medium/73. Set Matrix Zeroes/)
 - [ ] Spiral Matrix
 - [ ] Rotate Image
 - [ ] Word Search
