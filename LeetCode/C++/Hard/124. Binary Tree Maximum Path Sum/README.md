@@ -9,7 +9,7 @@ Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees
 
 ### 🚀 Performance
 - **Runtime:** 0 ms
-- **Memory:** 27.7 MB
+- **Memory:** 27.8 MB
 
 ---
 
