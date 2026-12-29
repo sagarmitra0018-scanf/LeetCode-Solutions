@@ -28,6 +28,6 @@ public:
             ans.push_back(level);
             flag=!flag;
         }
-        return 
+        return ans;
     }
 };
